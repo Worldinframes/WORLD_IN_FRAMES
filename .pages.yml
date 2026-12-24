@@ -21,8 +21,14 @@ content:
         label: Description
         type: text
       - name: image
-        label: Photograph
+        label: Cover Photograph
         type: image
+      - name: gallery
+        label: Photo Gallery (max. 12)
+        type: image
+        options:
+          multiple: { max: 12 }
+          unique: true
 
   - name: architecture
     label: Architecture
@@ -41,8 +47,14 @@ content:
         label: Description
         type: text
       - name: image
-        label: Photograph
+        label: Cover Photograph
         type: image
+      - name: gallery
+        label: Photo Gallery (max. 12)
+        type: image
+        options:
+          multiple: { max: 12 }
+          unique: true
 
   - name: aerial
     label: Aerial
@@ -61,8 +73,14 @@ content:
         label: Description
         type: text
       - name: image
-        label: Cover image
+        label: Cover Image
         type: image
+      - name: gallery
+        label: Photo Gallery (max. 12)
+        type: image
+        options:
+          multiple: { max: 12 }
+          unique: true
       - name: video_url
         label: Video URL
         type: string
