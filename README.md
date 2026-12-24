@@ -1,2 +1,2 @@
-# kristi-huqi-portofolio
+# WORLD IN FRAMES
 Personal portfolio and blog
