@@ -81,10 +81,13 @@ content:
         options:
           multiple: { max: 12 }
           unique: true
-      - name: video_url
-        label: Video URL
-        type: string
-
+      - name: video
+        label: Upload Video (MP4 / WebM)
+        type: file
+        options:
+          categories: [video]
+          extensions: [mp4, webm]
+          
   - name: stories
     label: Stories
     type: file
