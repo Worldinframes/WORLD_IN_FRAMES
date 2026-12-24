@@ -1,0 +1,85 @@
+
+media:
+  input: media
+  output: /WORLD_IN_FRAMES/media
+
+content:
+  - name: nature
+    label: Nature
+    type: file
+    path: content/nature/index.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: location
+        label: Location
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: image
+        label: Photograph
+        type: image
+
+  - name: architecture
+    label: Architecture
+    type: file
+    path: content/architecture/index.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: location
+        label: Location
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: image
+        label: Photograph
+        type: image
+
+  - name: aerial
+    label: Aerial
+    type: file
+    path: content/aerial/index.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: location
+        label: Location
+        type: string
+      - name: description
+        label: Description
+        type: text
+      - name: image
+        label: Cover image
+        type: image
+      - name: video_url
+        label: Video URL
+        type: string
+
+  - name: stories
+    label: Stories
+    type: file
+    path: content/stories/index.json
+    list: true
+    fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+      - name: excerpt
+        label: Excerpt
+        type: text
