@@ -8,7 +8,11 @@
   },
   {
     "title": "Sirmione",
-    "image": "/WORLD_IN_FRAMES/media/Screenshot_20261224_093246_Gallery.jpg"
+    "image": "/WORLD_IN_FRAMES/media/Screenshot_20261224_093246_Gallery.jpg",
+    "gallery": [
+      "/WORLD_IN_FRAMES/media/DJI_20260715200639_0011_D.jpg",
+      "/WORLD_IN_FRAMES/media/DJI_20260715200940_0012_D.jpg"
+    ]
   },
   {
     "title": "Moritzburg",
