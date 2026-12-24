@@ -1,7 +1,10 @@
 [
   {
     "title": "Palais Großer Garten",
-    "image": "/WORLD_IN_FRAMES/media/dji_fly_20260927_155452_0070_1790523631610_photo.jpg"
+    "image": "/WORLD_IN_FRAMES/media/dji_fly_20260927_155452_0070_1790523631610_photo.jpg",
+    "gallery": [
+      "/WORLD_IN_FRAMES/media/dji_fly_20260927_155210_0067_1790523716931_quickshot_1.jpg"
+    ]
   },
   {
     "title": "Sirmione",
