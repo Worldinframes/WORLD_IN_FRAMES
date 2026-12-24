@@ -12,6 +12,10 @@
   },
   {
     "title": "Moritzburg",
-    "image": "/WORLD_IN_FRAMES/media/dji_fly_20260503_151702_0_1777820991328_photo(1).jpg"
+    "image": "/WORLD_IN_FRAMES/media/20210424_151818-01.jpeg",
+    "gallery": [
+      "/WORLD_IN_FRAMES/media/20210424_150954-01.jpeg",
+      "/WORLD_IN_FRAMES/media/dji_fly_20260503_151702_0_1777820991328_photo(1).jpg"
+    ]
   }
 ]
