@@ -34,5 +34,17 @@
   {
     "title": "Wroclaw",
     "image": "/WORLD_IN_FRAMES/media/file_00000000b4b092108cfed6bc14374dd9(1).png"
+  },
+  {
+    "title": "CYBERPUNK",
+    "image": "/WORLD_IN_FRAMES/media/file_00000000f53891f48233d89937cbee7c.png",
+    "gallery": [
+      "/WORLD_IN_FRAMES/media/file_00000000cf1891f48dbf1041080a1a0c.png",
+      "/WORLD_IN_FRAMES/media/file_0000000026349210a3bbafb50e5abe1a.png",
+      "/WORLD_IN_FRAMES/media/file_000000004eb49210a365cc66c66e1357.png",
+      "/WORLD_IN_FRAMES/media/file_00000000d8d09243870f267686c3a74f.png",
+      "/WORLD_IN_FRAMES/media/file_000000008d009210983d9812878b5973.png",
+      "/WORLD_IN_FRAMES/media/file_00000000a33491f49d94ad6331d62942.png"
+    ]
   }
 ]
